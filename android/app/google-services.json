@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "88469250940",
+    "project_id": "kidstoryn-d5960",
+    "storage_bucket": "kidstoryn-d5960.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88469250940:android:7cc056d45f85f6c0a97af9",
+        "android_client_info": {
+          "package_name": "com.story.kids_story_n"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgUkBDUAgHEr9NTKYGqnj3vgHVx028grg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "kidstoryn-d5960",
+          "appId": "1:88469250940:android:7cc056d45f85f6c0a97af9",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "kidstoryn-d5960",
+          "configurations": {
+            "android": "1:88469250940:android:7cc056d45f85f6c0a97af9",
+            "ios": "1:88469250940:ios:614dd3d5106fb94da97af9",
+            "windows": "1:88469250940:web:0ee604c58af251bda97af9"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
