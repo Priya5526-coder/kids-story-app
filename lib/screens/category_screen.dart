@@ -3,6 +3,8 @@ import '../models/category_model.dart';
 import '../services/firestore_service.dart';
 import 'story_list_screen.dart';
 import 'package:cached_network_image/cached_network_image.dart';
+import 'package:share_plus/share_plus.dart';
+
 
 class CategoryScreen extends StatelessWidget {
   const CategoryScreen({super.key});
@@ -12,7 +14,20 @@ class CategoryScreen extends StatelessWidget {
     final firestoreService = FirestoreService();
 
     return Scaffold(
-      appBar: AppBar(title: const Text("Story Categories")),
+      appBar: AppBar(title: const Text("Story Categories"), actions: [
+  IconButton(
+    icon: const Icon(Icons.share),
+    onPressed: () {
+      Share.share(
+        "Check out this amazing Kids Story App! 📚✨\n\n"
+        "Download now and enjoy fun stories for children!\n\n"
+        "Download here 👇\n"
+        "https://play.google.com/apps/internaltest/4701659613370951210"
+      );
+    },
+  ),
+],
+),
       body: StreamBuilder<List<CategoryModel>>(
         stream: firestoreService.getCategories(),
         builder: (context, snapshot) {

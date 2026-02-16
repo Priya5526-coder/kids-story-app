@@ -26,6 +26,7 @@ class FirestoreService {
         .collection('categories')
         .doc(categoryId)
         .collection('stories')
+        .where('hide', isEqualTo: false) // 🔥 IMPORTANT       
         .snapshots()
         .map((snapshot) {
       return snapshot.docs.map((doc) {
